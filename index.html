@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Sobre o jogo | PIXEL RUNNER</title>
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header class="site-header">
+		<a class="logo" href="index.html">PIXEL RUNNER</a>
+		<nav aria-label="Principal">
+			<a href="index.html" aria-current="page">O jogo</a>
+			<a href="jogo.html">Jogar</a>
+			<a href="devs.html">Desenvolvedores</a>
+		</nav>
+	</header>
+	<main>
+		<section class="hero">
+			<div>
+				<h1>PIXEL RUNNER</h1>
+				<p class="lead">Um jogo de tiro com visão de cima, no estilo Game Boy. Atire, desvie e limpe quatro
+					fases até enfrentar o chefe.</p>
+				<a class="btn" href="jogo.html">Jogar agora</a>
+			</div>
+			<svg viewBox="0 0 320 180" role="img" aria-label="Cena do jogo: o jogador atira contra três inimigos">
+				<g stroke="#8bac0f" stroke-width="1">
+					<path
+						d="M0 40H320M0 80H320M0 120H320M0 160H320M40 0V180M80 0V180M120 0V180M160 0V180M200 0V180M240 0V180M280 0V180" />
+				</g>
+				<rect x="150" y="50" width="12" height="60" fill="#0f380f" stroke="#306230" stroke-width="2" />
+				<rect x="40" y="78" width="24" height="24" fill="#0f380f" />
+				<rect x="62" y="87" width="20" height="6" fill="#0f380f" />
+				<rect x="48" y="82" width="6" height="4" fill="#9bbc0f" />
+				<rect x="48" y="94" width="6" height="4" fill="#9bbc0f" />
+				<rect x="100" y="88" width="6" height="6" fill="#0f380f" />
+				<rect x="120" y="88" width="6" height="6" fill="#0f380f" />
+				<g fill="#306230" stroke="#0f380f" stroke-width="2">
+					<rect x="220" y="40" width="22" height="22" />
+					<rect x="250" y="86" width="22" height="22" />
+					<rect x="215" y="124" width="22" height="22" />
+				</g>
+				<g fill="#0f380f">
+					<rect x="222" y="46" width="5" height="5" />
+					<rect x="222" y="54" width="5" height="5" />
+					<rect x="252" y="92" width="5" height="5" />
+					<rect x="252" y="100" width="5" height="5" />
+					<rect x="217" y="130" width="5" height="5" />
+					<rect x="217" y="138" width="5" height="5" />
+				</g>
+			</svg>
+		</section>
+
+		<section class="panel">
+			<h2>Sobre o jogo</h2>
+			<p><b>PIXEL RUNNER</b> é um jogo 2D de tiro com visão de cima (top-down), inspirado em Hotline Miami. Você
+				controla um soldado quadrado numa arena cheia de paredes e precisa eliminar todos os inimigos antes que
+				eles encostem em você.</p>
+			<p>O jogo foi feito com <b>HTML Canvas e JavaScript puro</b>, sem bibliotecas nem engine. A arte imita o
+				Game Boy clássico, com paletas de 4 tons, e todos os sons são sintetizados na hora pelo navegador, sem
+				nenhum arquivo de áudio.</p>
+		</section>
+
+		<section>
+			<div class="grid">
+				<article class="panel">
+					<h3>Quatro fases</h3>
+					<p>Cada fase tem layout de paredes, paleta e dificuldade próprios. Os inimigos ficam mais numerosos,
+						mais rápidos e mais resistentes a cada etapa.</p>
+				</article>
+				<article class="panel">
+					<h3>Três armas</h3>
+					<p>Troque de arma a qualquer momento: tiro normal, espingarda em leque e tiro perfurante que
+						atravessa os inimigos.</p>
+				</article>
+				<article class="panel">
+					<h3>Chefe final</h3>
+					<p>A última fase traz um chefe grande, com 25 de vida, que dá investidas rápidas na sua direção.</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="panel">
+			<h2>As fases</h2>
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr>
+							<th>Fase</th>
+							<th>Paleta</th>
+							<th>Inimigos</th>
+							<th>Desafio</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>1</td>
+							<td><span class="swatch" style="background:#0f380f"></span><span class="swatch"
+									style="background:#306230"></span><span class="swatch"
+									style="background:#8bac0f"></span><span class="swatch"
+									style="background:#9bbc0f"></span> Verde</td>
+							<td>6</td>
+							<td>Inimigos lentos e fracos. Ótima para treinar a mira.</td>
+						</tr>
+						<tr>
+							<td>2</td>
+							<td><span class="swatch" style="background:#0b1f3a"></span><span class="swatch"
+									style="background:#2f5f9e"></span><span class="swatch"
+									style="background:#9cc3e6"></span><span class="swatch"
+									style="background:#b4d4f0"></span> Azul</td>
+							<td>8</td>
+							<td>Mais inimigos e mais velocidade, com corredores estreitos.</td>
+						</tr>
+						<tr>
+							<td>3</td>
+							<td><span class="swatch" style="background:#3b1a08"></span><span class="swatch"
+									style="background:#a8531a"></span><span class="swatch"
+									style="background:#e0b878"></span><span class="swatch"
+									style="background:#efcb90"></span> Laranja</td>
+							<td>10</td>
+							<td>Cada inimigo aguenta 2 tiros normais.</td>
+						</tr>
+						<tr>
+							<td>4</td>
+							<td><span class="swatch" style="background:#1f0a33"></span><span class="swatch"
+									style="background:#7a2f7a"></span><span class="swatch"
+									style="background:#c9a0d0"></span><span class="swatch"
+									style="background:#dbb8e0"></span> Roxo</td>
+							<td>Chefe + 3</td>
+							<td>O chefe dá investidas e tira mais vida ao encostar.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section class="panel">
+			<h2>Armas</h2>
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr>
+							<th>Tecla</th>
+							<th>Arma</th>
+							<th>Como funciona</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td><kbd>1</kbd></td>
+							<td>Normal</td>
+							<td>Um tiro por vez, cadência média. A arma mais equilibrada.</td>
+						</tr>
+						<tr>
+							<td><kbd>2</kbd></td>
+							<td>Espingarda</td>
+							<td>Cinco projéteis em leque com alcance curto. Forte de perto, mas recarrega devagar.</td>
+						</tr>
+						<tr>
+							<td><kbd>3</kbd></td>
+							<td>Perfurante</td>
+							<td>Tiro rápido com o dobro de dano que atravessa todos os inimigos da linha.</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section class="panel">
+			<h2>Pontuação e vida</h2>
+			<p>Cada inimigo eliminado vale <b>100 pontos</b> e o chefe vale <b>1000</b>. Você começa com <b>100 de
+					vida</b>. Encostar num inimigo tira 20, e no chefe tira 35, e você fica invulnerável por um instante
+				depois de cada golpe. Ao limpar uma fase, recupera 30 de vida.</p>
+			<a class="btn" href="jogo.html">Ver como jogar</a>
+		</section>
+	</main>
+	<footer>PIXEL RUNNER · projeto acadêmico · <a href="devs.html">conheça a equipe</a></footer>
+</body>
+
+</html>

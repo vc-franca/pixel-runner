@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Jogar | PIXEL RUNNER</title>
+	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="jogo">
+	<header class="site-header">
+		<a class="logo" href="index.html">PIXEL RUNNER</a>
+		<nav aria-label="Principal">
+			<a href="index.html">O jogo</a>
+			<a href="jogo.html" aria-current="page">Jogar</a>
+			<a href="devs.html">Desenvolvedores</a>
+		</nav>
+	</header>
+	<main style="align-items:center;gap:24px">
+		<h1 style="padding-top:24px">Jogar</h1>
+		<canvas id="game" width="960" height="540" aria-label="Área do jogo PIXEL RUNNER"></canvas>
+		<p class="hint"><b>WASD</b> mover &nbsp; <b>MOUSE</b> mirar &nbsp; <b>CLIQUE</b> atirar &nbsp; <b>1 2 3</b>
+			armas &nbsp; <b>M</b> som</p>
+
+		<section class="panel goal" style="width:100%">
+			<h2>Objetivo</h2>
+			<p>Elimine <b>todos os inimigos</b> de cada fase sem deixar sua vida chegar a zero. São <b>4 fases</b>, e a
+				última termina com um chefe. Derrote o chefe para vencer o jogo. Quanto mais inimigos você elimina, mais
+				pontos faz.</p>
+		</section>
+
+		<div class="howto" style="width:100%">
+			<section class="panel">
+				<h2>Comandos</h2>
+				<div class="table-wrap">
+					<table style="min-width:0">
+						<thead>
+							<tr>
+								<th>Ação</th>
+								<th>Controle</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Mover</td>
+								<td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td>
+							</tr>
+							<tr>
+								<td>Mirar</td>
+								<td>Mover o mouse</td>
+							</tr>
+							<tr>
+								<td>Atirar</td>
+								<td>Clique esquerdo (pode segurar)</td>
+							</tr>
+							<tr>
+								<td>Arma normal</td>
+								<td><kbd>1</kbd></td>
+							</tr>
+							<tr>
+								<td>Espingarda</td>
+								<td><kbd>2</kbd></td>
+							</tr>
+							<tr>
+								<td>Perfurante</td>
+								<td><kbd>3</kbd></td>
+							</tr>
+							<tr>
+								<td>Ligar/desligar som</td>
+								<td><kbd>M</kbd></td>
+							</tr>
+							<tr>
+								<td>Começar ou continuar</td>
+								<td>Clique ou <kbd>Enter</kbd></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+			<section class="panel">
+				<h2>Dicas</h2>
+				<ul>
+					<li>Inimigos que encostam em você tiram vida: <b>20</b> cada, e <b>35</b> o chefe.</li>
+					<li>Ao limpar uma fase, você recupera <b>30</b> de vida.</li>
+					<li>Use as paredes como cobertura. Elas bloqueiam seus tiros e os inimigos.</li>
+					<li>Espingarda: ótima de perto, fraca de longe.</li>
+					<li>Perfurante: atravessa uma fila inteira de inimigos.</li>
+					<li>O chefe dá investidas rápidas. Desvie e atire depois.</li>
+				</ul>
+			</section>
+		</div>
+	</main>
+	<footer>PIXEL RUNNER · projeto acadêmico</footer>
+	<script src="js/sound.js"></script>
+	<script src="js/map.js"></script>
+	<script src="js/player.js"></script>
+	<script src="js/combat.js"></script>
+	<script src="js/enemies.js"></script>
+	<script src="js/ui.js"></script>
+	<script src="js/main.js"></script>
+</body>
+
+</html>
